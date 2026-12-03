@@ -1,0 +1,8 @@
+node_modules/
+dist/
+server.mjs
+.env
+.env.local
+data/
+uploads/
+*.log

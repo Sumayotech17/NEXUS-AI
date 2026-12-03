@@ -1,0 +1,6 @@
+{
+  "name": "NEXUS AI",
+  "description": "Your Intelligent Study Companion — AI-powered educational workspace for university students with PDF notes, bilingual tutoring, smart summaries, quizzes, flashcards, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
